@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<suite name ="loginsuite using parameter">
+
+    <Listeners>
+        <Listeners class-name="com.aventstack.extentreports.testng.listener.ExtentITestListenerClassAdapter"/>
+    </Listeners>
+
+
+    <test name ="bothcorrect">
+        <parameter name ="username" value ="Admin"></parameter>
+        <parameter name ="password" value ="admin123"></parameter>
+        <parameter name ="validation" value ="valid"></parameter>
+        <classes>
+            <class name= "DataDrivenTest.LoginUsingParameter"/>
+
+        </classes>
+    </test>
+
+    <test name ="bothIncorrect">
+        <parameter name ="username" value ="Admi"></parameter>
+        <parameter name ="password" value ="admin12"></parameter>
+        <parameter name ="validation" value ="ivalid"></parameter>
+        <classes>
+
+            <class name= "DataDrivenTest.LoginUsingParameter"/>
+
+        </classes>
+    </test>
+
+    <test name ="correctPassword">
+        <parameter name ="username" value ="Admi"></parameter>
+        <parameter name ="password" value ="admin123 "></parameter>
+        <parameter name ="validation" value ="ivalid"></parameter>
+        <classes>
+
+            <class name= "DataDrivenTest.LoginUsingParameter"/>
+
+        </classes>
+    </test>
+
+    <test name ="correctUsername">
+        <parameter name ="username" value ="Admin"></parameter>
+        <parameter name ="password" value ="admin12"></parameter>
+        <parameter name ="validation" value ="ivalid"></parameter>
+        <classes>
+            <class name= "DataDrivenTest.LoginUsingParameter"/>
+        </classes>
+    </test>
+</suite>
